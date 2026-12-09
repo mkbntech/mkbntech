@@ -27,7 +27,9 @@ I am a **Lead Platform Engineer** and **Cloud Native Architect** focused on the 
 
 ### 🌟 Featured Content from Mkbn Tech
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=oLxWFH7YObM"><img width="140px" src="https://i.ytimg.com/vi/oLxWFH7YObM/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/xiFozCKX9tA"><img width="140px" src="https://i.ytimg.com/vi/xiFozCKX9tA/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/xiFozCKX9tA">A Complete GitOps CI/CD Platform on OpenShift! #devops #kubernetes #openshift</a><br/>Dec 9, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=oLxWFH7YObM"><img width="140px" src="https://i.ytimg.com/vi/oLxWFH7YObM/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=oLxWFH7YObM">Kargo Explained in 25 Mins: Kubernetes GitOps Promotion &lpar;k3d Lab&rpar;</a><br/>Dec 2, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/cV-5g5ga3UM"><img width="140px" src="https://i.ytimg.com/vi/cV-5g5ga3UM/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/cV-5g5ga3UM">OpenTelemetry on OpenShift Done Right #devops #observability #cloudcomputing</a><br/>Nov 28, 2026</td></tr></table>
@@ -35,8 +37,6 @@ I am a **Lead Platform Engineer** and **Cloud Native Architect** focused on the 
 <td><a href="https://www.youtube.com/watch?v=gFB9gD27hZk">The Complete Guide to OpenTelemetry on OpenShift Zero Code Auto Instrumentation!</a><br/>Nov 21, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/hLh2zKgljm4"><img width="140px" src="https://i.ytimg.com/vi/hLh2zKgljm4/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/hLh2zKgljm4">Build a Single Node OpenShift &lpar;SNO&rpar;!</a><br/>Oct 28, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/qDEGeCblXOo"><img width="140px" src="https://i.ytimg.com/vi/qDEGeCblXOo/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/qDEGeCblXOo">Zero-Config Azure MCP #devops #azure #mcp</a><br/>Oct 26, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 ---
