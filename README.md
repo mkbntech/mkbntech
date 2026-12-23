@@ -27,7 +27,9 @@ I am a **Lead Platform Engineer** and **Cloud Native Architect** focused on the 
 
 ### 🌟 Featured Content from Mkbn Tech
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=zeURXVZwRkQ"><img width="140px" src="https://i.ytimg.com/vi/zeURXVZwRkQ/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=_GgzK0hREZI"><img width="140px" src="https://i.ytimg.com/vi/_GgzK0hREZI/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/watch?v=_GgzK0hREZI">Kubernetes 1.38: What Can Break Your Upgrade &lpar;Pre-Flight Audit&rpar;</a><br/>Dec 23, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=zeURXVZwRkQ"><img width="140px" src="https://i.ytimg.com/vi/zeURXVZwRkQ/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zeURXVZwRkQ">Will This LLM Fit on Your GPU Exact Weights + KV Cache Math Verified Live &lpar;Ep 03&rpar;</a><br/>Dec 21, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=woTRP7n12yY"><img width="140px" src="https://i.ytimg.com/vi/woTRP7n12yY/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=woTRP7n12yY">LLMs Explained for Platform &amp; SRE Engineers Prefill, Decode &amp; Live GPU Telemetry &lpar;Ep 02&rpar;</a><br/>Dec 19, 2026</td></tr></table>
@@ -35,8 +37,6 @@ I am a **Lead Platform Engineer** and **Cloud Native Architect** focused on the 
 <td><a href="https://www.youtube.com/watch?v=erC_1FGSYdQ">Platform Engineer to AI Infra Engineer — The 5-Module Kubernetes Roadmap &lpar;Ep 01&rpar;</a><br/>Dec 14, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/xiFozCKX9tA"><img width="140px" src="https://i.ytimg.com/vi/xiFozCKX9tA/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/xiFozCKX9tA">A Complete GitOps CI/CD Platform on OpenShift! #devops #kubernetes #openshift</a><br/>Dec 9, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=oLxWFH7YObM"><img width="140px" src="https://i.ytimg.com/vi/oLxWFH7YObM/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=oLxWFH7YObM">Kargo Explained in 25 Mins: Kubernetes GitOps Promotion &lpar;k3d Lab&rpar;</a><br/>Dec 2, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 ---
