@@ -27,7 +27,9 @@ I am a **Lead Platform Engineer** and **Cloud Native Architect** focused on the 
 
 ### 🌟 Featured Content from Mkbn Tech
 
-<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=9VEOei_1YqI"><img width="140px" src="https://i.ytimg.com/vi/9VEOei_1YqI/mqdefault.jpg"></a></td>
+<!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/gs6zhS-jXnM"><img width="140px" src="https://i.ytimg.com/vi/gs6zhS-jXnM/mqdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/gs6zhS-jXnM">Your Kubernetes Pod Is Running… So Why Is It Dead? #kubernetes #devops #shorts</a><br/>Dec 30, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/watch?v=9VEOei_1YqI"><img width="140px" src="https://i.ytimg.com/vi/9VEOei_1YqI/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=9VEOei_1YqI">Sharing GPUs on Kubernetes: Live Time-Slicing Demo, Hardware MIG &amp; DRA &lpar;Ep 05&rpar;</a><br/>Dec 28, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=4mePDgDTHUw"><img width="140px" src="https://i.ytimg.com/vi/4mePDgDTHUw/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=4mePDgDTHUw">Your First GPU Node on Kubernetes — NVIDIA GPU Operator Deep Dive &lpar;Ep 04&rpar;</a><br/>Dec 26, 2026</td></tr></table>
@@ -35,8 +37,6 @@ I am a **Lead Platform Engineer** and **Cloud Native Architect** focused on the 
 <td><a href="https://www.youtube.com/watch?v=_GgzK0hREZI">Kubernetes 1.38: What Can Break Your Upgrade &lpar;Pre-Flight Audit&rpar;</a><br/>Dec 23, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/watch?v=zeURXVZwRkQ"><img width="140px" src="https://i.ytimg.com/vi/zeURXVZwRkQ/mqdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/watch?v=zeURXVZwRkQ">Will This LLM Fit on Your GPU Exact Weights + KV Cache Math Verified Live &lpar;Ep 03&rpar;</a><br/>Dec 21, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/watch?v=woTRP7n12yY"><img width="140px" src="https://i.ytimg.com/vi/woTRP7n12yY/mqdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=woTRP7n12yY">LLMs Explained for Platform &amp; SRE Engineers Prefill, Decode &amp; Live GPU Telemetry &lpar;Ep 02&rpar;</a><br/>Dec 19, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
 
 ---
